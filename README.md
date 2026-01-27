@@ -31,8 +31,6 @@ The Linux operating system, while powerful, suffers from extreme fragmentation a
 
 Historically, system utilities relied on `system()` or `popen()` to delegate tasks to `/bin/sh`. This approach introduces command injection risks and incurs performance penalties due to shell process spawning.
 
-pkg-wizard enforces a **Native Execution Policy**. Every external tool (`fpm`, `gcc`, `tar`, etc.) is invoked via the `fork()` / `exec()` model.
-
 * **Argument Arrays**
   Commands are passed as discrete `char *argv[]` arrays, ensuring the kernel receives exact arguments. Special characters (`; | & $`) are never interpreted as control operators.
 
@@ -124,10 +122,6 @@ If no build system exists:
 * Binary placed into `/app/bin`
 
 ---
-
-## 5. Conversion and Translation Engine
-
-Binary conversion is a surgical process, not a container swap.
 
 ### 5.1 Filesystem Normalization
 
