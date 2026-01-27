@@ -14,7 +14,7 @@
 
 The Linux operating system, while powerful, suffers from extreme fragmentation at the software distribution layer. Different distributions utilize incompatible package formats (DEB, RPM, PKG.TAR.ZST) and differing filesystem hierarchy standards (FHS vs. distro-specific variations such as `/usr/lib64`). This fragmentation creates a *walled garden* effect, where software developed for one ecosystem is unusable on another without significant manual effort.
 
-**pkg-wizard** is designed to solve this problem at the systems level. It is not a script or a wrapper; it is a high-performance orchestration engine written in native C that treats the entire Linux ecosystem as a single, unified target. By performing deep binary surgery and intelligent environment abstraction, pkg-wizard allows any software package to be adapted for any system.
+**pkg-wizard** is designed to solve this problem at the systems level.
 
 ### Architectural Goals (v0.3.0)
 
