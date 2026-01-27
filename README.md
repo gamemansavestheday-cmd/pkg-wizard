@@ -1,7 +1,7 @@
 # PKG-WIZARD
 
 
-> *(Paraphrased by AI. AI used is custom-made.)*
+> *(Read Me is Paraphrased by AI. AI used is custom-made.)*
 
 **Technical Reference and Operations Manual**
 **Version:** 0.3.0
